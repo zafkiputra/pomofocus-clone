@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/pomofocus-clone/static/css/main.cb7cd784.css",
+    "main.js": "/pomofocus-clone/static/js/main.f4372fcd.js",
+    "static/js/453.112c5ad4.chunk.js": "/pomofocus-clone/static/js/453.112c5ad4.chunk.js",
+    "index.html": "/pomofocus-clone/index.html",
+    "main.cb7cd784.css.map": "/pomofocus-clone/static/css/main.cb7cd784.css.map",
+    "main.f4372fcd.js.map": "/pomofocus-clone/static/js/main.f4372fcd.js.map",
+    "453.112c5ad4.chunk.js.map": "/pomofocus-clone/static/js/453.112c5ad4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cb7cd784.css",
+    "static/js/main.f4372fcd.js"
+  ]
+}
