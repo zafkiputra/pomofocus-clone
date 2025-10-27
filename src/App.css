@@ -1,38 +1,102 @@
-.App {
-  text-align: center;
+:root {
+  --pomodoro-bg: #d95550;
+  --shortbreak-bg: #4c9195;
+  --longbreak-bg: #457ca3;
+  --white: #fff;
+  --button-bg-transparent: rgba(255, 255, 255, 0.2);
+  --font-main: 'Arial', sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  transition: background-color 0.5s ease;
+  color: var(--white);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.app {
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center;
+  transition: background-color 0.5s ease;
 }
 
-.App-link {
-  color: #61dafb;
+.app.pomodoro { background-color: var(--pomodoro-bg); }
+.app.shortBreak { background-color: var(--shortbreak-bg); }
+.app.longBreak { background-color: var(--longbreak-bg); }
+
+.container {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 20px 40px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 480px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.modes button {
+  background: none;
+  border: none;
+  color: var(--white);
+  padding: 5px 15px;
+  margin: 0 5px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.modes button.active {
+  background-color: var(--button-bg-transparent);
+  font-weight: bold;
+}
+
+.timer {
+  margin: 20px 0;
+}
+
+.timer h1 {
+  font-size: 100px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.controls .start-button {
+  background-color: var(--white);
+  color: var(--pomodoro-bg);
+  border: none;
+  padding: 15px 40px;
+  font-size: 22px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  box-shadow: 0 5px 0 #ddd;
+  transition: all 0.2s ease;
+  margin-right: 10px;
+}
+.app.shortBreak .controls .start-button { color: var(--shortbreak-bg); }
+.app.longBreak .controls .start-button { color: var(--longbreak-bg); }
+
+
+.controls .start-button:active {
+  transform: translateY(2px);
+  box-shadow: 0 3px 0 #ddd;
+}
+
+.controls .reset-button {
+  background: none;
+  border: none;
+  color: var(--white);
+  font-size: 16px;
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.controls .reset-button:hover {
+  opacity: 1;
+}
+
+.counter {
+  margin-top: 20px;
+  font-size: 16px;
 }
